@@ -17,7 +17,10 @@ TEST_CSV = os.path.join(_HERE, "data", "test_messages.csv")
 
 def main():
     df = pd.read_csv(TEST_CSV)
-    scams = df[df["label"] == 1].head(10)
+    scams = pd.concat([
+    df[df["label"] == 1].head(5),
+    df[df["label"] == 0].head(5)
+])
     if len(scams) < 10:
         print(f"Warning: only {len(scams)} scam rows found in test set.")
 

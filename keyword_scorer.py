@@ -1,19 +1,70 @@
-"""keyword.py — rule-based NLP fallback scorer. Owned by P2.
 
-Used when model.joblib is missing/unreadable. Pure keyword groups with weights.
+"""keyword_scorer.py — rule-based NLP fallback scorer. Owned by P2."""
 
-FROZEN CONTRACT:
-    keyword_score(message: str) -> {"score": int 0-100, "reasons": [str]}
-"""
-from __future__ import annotations
+import re
 
-# group_name -> (list of phrases, per-group weight)
 _GROUPS = {
-    "urgency": (["urgent", "immediately", "expires today", "last warning"], 15),
-    "kyc":     (["kyc", "verify", "re-verify", "update your account"], 20),
-    "otp":     (["otp", "one time password", "share otp"], 20),
-    "money":   (["lottery", "winner", "prize", "cashback", "refund"], 15),
-    "action":  (["click", "link", "verify now", "pay now"], 10),
+    "urgency": (
+        [
+            "urgent", "immediately", "expires today",
+            "last warning", "account suspended",
+            "will be blocked"
+        ],
+        15
+    ),
+
+    "kyc_identity": (
+        [
+            "kyc", "aadhaar", "pan card",
+            "verify your account", "update your account",
+            "sim blocked"
+        ],
+        20
+    ),
+
+    "credentials": (
+        [
+            "otp", "one time password", "share otp",
+            "bank account number", "account details",
+            "password", "pin"
+        ],
+        25
+    ),
+
+    "lottery_prize": (
+        [
+            "lottery", "lucky draw", "winner", "won",
+            "prize", "10 lakh", "cashback",
+            "claim your prize"
+        ],
+        20
+    ),
+
+    "fake_jobs": (
+        [
+            "work from home", "online reviewers",
+            "earn rs", "daily income", "hiring",
+            "task job", "telegram task"
+        ],
+        20
+    ),
+
+    "advance_payment": (
+        [
+            "deposit", "registration fee", "training fee",
+            "pay rs", "unlock tasks", "activate your account",
+            "shipping fee"
+        ],
+        25
+    ),
+
+    "suspicious_action": (
+        [
+            "click", "link", "verify now",
+            "pay now", "reply with", "join now"
+        ],
+        10
+    ),
 }
 
 
@@ -24,9 +75,21 @@ def keyword_score(message: str) -> dict:
     low = message.lower()
     total = 0
     reasons = []
+
     for group, (phrases, weight) in _GROUPS.items():
-        if any(p in low for p in phrases):
+        matched = any(
+            re.search(
+                r'(?<!\w)' + re.escape(phrase) + r'(?!\w)',
+                low
+            )
+            for phrase in phrases
+        )
+
+        if matched:
             total += weight
             reasons.append(group)
 
-    return {"score": min(total, 100), "reasons": reasons}
+    return {
+        "score": min(total, 100),
+        "reasons": reasons
+    }
