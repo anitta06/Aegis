@@ -1,0 +1,67 @@
+text,label,language,scam_type,source
+"Your HDFC account will be suspended today. Complete KYC now at http://hdfc-kycupdate.top to avoid closure",1,en,kyc,self-written
+"Final notice: Aadhaar not verified. Click bit.ly/aadhaar-fix and enter your details within 1 hour",1,en,kyc,self-written
+"Dear customer your Paytm wallet is limited. Update KYC at http://paytm-care.xyz now",1,en,kyc,self-written
+"Your SIM will be blocked in 24 hours due to incomplete KYC. Call 98XXXXXXXX to verify",1,en,kyc,self-written
+"Dear winner, you have been chosen for a Rs 25 lakh KBC lottery. Contact our manager on WhatsApp to claim",1,en,lottery,self-written
+"Flipkart anniversary: you won a Samsung TV. Pay Rs 999 shipping to receive it",1,en,lottery,self-written
+"Your mobile number won 10 lakh in the Jio lucky draw. Reply with your bank account number",1,en,lottery,self-written
+"Hiring online reviewers, earn Rs 3000 daily. Deposit Rs 1000 to activate your account",1,en,job,self-written
+"Amazon is hiring for work from home. Pay Rs 750 training fee to confirm your seat",1,en,job,self-written
+"Telegram task job: like videos and earn Rs 5000. Join now and pay Rs 200 to unlock tasks",1,en,job,self-written
+"Your power connection will be disconnected tonight at 9:30 pm as bill is unpaid. Call 90XXXXXXXX",1,en,electricity_bill,self-written
+"Electricity board notice: last bill not updated. Pay Rs 10 at http://power-bill-pay.top to avoid disconnection",1,en,electricity_bill,self-written
+"Your electricity service will stop today. Download this app to pay dues immediately",1,en,electricity_bill,self-written
+"You have received Rs 5000 on PhonePe. Scan this QR code and enter your PIN to accept",1,en,upi,self-written
+"Your courier is held at customs. Pay Rs 1850 at http://courier-clear.xyz to release the parcel",1,en,other,self-written
+"Your OTP for SBI is 483920. Do not share. -SBI",0,en,none,self-written
+"Your KYC verification is complete. Thank you for updating your details",0,en,none,self-written
+"Rs 1200 credited to your account from salary. Available balance Rs 18450",0,en,none,self-written
+"Your electricity bill for November is Rs 980. Last date 20 Dec. Pay on the official app",0,en,none,self-written
+"Interview scheduled with the HR team on Wednesday at 10:30 am. Please carry your ID card",0,en,none,self-written
+"Track your order at https://www.amazon.in/orders",0,en,none,self-written
+"Your refund of Rs 450 has been credited to your original payment method",0,en,none,self-written
+"Class test on Friday is postponed to Monday",0,en,none,self-written
+"Your flight 6E 214 departs at 7:45 am. Web check-in is open",0,en,none,self-written
+"Mom: reached home safely, will call you in the evening",0,en,none,self-written
+"Your credit card statement is generated. Minimum due Rs 500, due date 5 Jan",0,en,none,self-written
+"Your OTP for Aadhaar login is 215604. Valid for 10 minutes. Do not share with anyone",0,en,none,self-written
+"Your gas cylinder booking is confirmed. Delivery within 3 days",0,en,none,self-written
+"Lunch today at 1? I will wait near the canteen",0,en,none,self-written
+"Your library membership has been renewed until June",0,en,none,self-written
+"Your Axis Bank account is on hold. Submit PAN and Aadhaar at http://axis-secure-kyc.click today",1,en,kyc,self-written
+"RBI order: complete video KYC within 2 hours or your account will be closed. Click the link now",1,en,kyc,self-written
+"Your ICICI debit card is deactivated. Reactivate by entering your card number and PIN at http://icici-card-help.top",1,en,kyc,self-written
+"Dear user, your net banking will expire today. Update your details at http://netbank-renew.xyz",1,en,kyc,self-written
+"Your Jio SIM KYC has failed. Send a copy of your Aadhaar to 98XXXXXXXX to avoid disconnection",1,en,kyc,self-written
+"Dear customer, you are the lucky winner of Rs 5 lakh in the Paytm festival offer. Pay Rs 1500 tax to receive it",1,en,lottery,self-written
+"Congratulations, your number was picked in the Airtel mega draw. Share your account number to get the cash prize",1,en,lottery,self-written
+"You have won a free Royal Enfield bike! Pay Rs 4000 registration to claim",1,en,lottery,self-written
+"Lucky coupon: scratch and win Rs 10000 cashback. Enter your UPI PIN to receive the money",1,en,lottery,self-written
+"WhatsApp lottery: your number won 8 crore pounds. Contact the claim officer with your passport copy",1,en,lottery,self-written
+"Earn Rs 20000 weekly by rating hotels online. Deposit Rs 2000 to begin your first task",1,en,job,self-written
+"Urgent hiring for data entry operators from home. Pay Rs 400 for ID card and get started",1,en,job,self-written
+"Join our YouTube liking job and get Rs 500 per task. Pay Rs 300 to unlock premium tasks",1,en,job,self-written
+"Government job vacancy without exam. Pay Rs 5000 as security deposit to confirm your appointment letter",1,en,job,self-written
+"Part time job offer: invest Rs 1000 and earn Rs 3000 in one hour. Message us on Telegram now",1,en,job,self-written
+"Congratulations, you are shortlisted for a work from home job at Flipkart. Pay Rs 650 verification fee",1,en,job,self-written
+"Your electricity bill is overdue. Supply will be cut at 8 pm. Call 70XXXXXXXX now to avoid penalty",1,en,electricity_bill,self-written
+"Dear consumer, your meter reading is not updated. Pay Rs 25 at http://bill-update-now.xyz to keep your connection",1,en,electricity_bill,self-written
+"Final warning: power disconnection tonight due to unpaid dues. Install this app and pay immediately",1,en,electricity_bill,self-written
+"Your water and electricity connection will be terminated in 1 hour. Contact our officer on 96XXXXXXXX",1,en,electricity_bill,self-written
+"Electricity department: your last payment failed. Re-pay Rs 1800 using the link to avoid disconnection",1,en,electricity_bill,self-written
+"Your gas subsidy is stopped. Click http://gas-subsidy-fix.top and enter your bank details to restart",1,en,electricity_bill,self-written
+"Your OTP is 564738 for transaction of Rs 1500. Do not share with anyone. -HDFC Bank",0,en,none,self-written
+"Your OTP for Paytm login is 902315. Valid for 5 minutes",0,en,none,self-written
+"Dear customer, your electricity bill of Rs 860 has been generated. Due date 18 Dec",0,en,none,self-written
+"Payment of Rs 1850 received. Thank you for paying your electricity bill",0,en,none,self-written
+"Your KYC documents have been verified successfully. Your account is active",0,en,none,self-written
+"Rs 3000 withdrawn from ATM on 12 Dec. Avl bal Rs 9420. -Axis Bank",0,en,none,self-written
+"Your prize order from the college fest has been delivered to the department office",0,en,none,self-written
+"Hi, I paid the fee yesterday. Can you confirm if you received it?",0,en,none,self-written
+"Your job application has been received. We will contact you if you are shortlisted",0,en,none,self-written
+"Your Amazon order has been delivered. Rate your experience in the app",0,en,none,self-written
+"Your cashback of Rs 20 has been added to your wallet",0,en,none,self-written
+"Please carry your ID card and hall ticket to the exam centre tomorrow",0,en,none,self-written
+"Your gas cylinder has been dispatched and will reach you today",0,en,none,self-written
+"Mess bill for this month is Rs 3200. Please pay at the hostel office by Friday",0,en,none,self-written
