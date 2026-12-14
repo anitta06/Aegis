@@ -8,7 +8,7 @@ import os
 import pandas as pd
 
 from explain import explain_text, _load_pipeline
-from keyword import keyword_score
+from keyword_scorer import keyword_score
 from model import analyze_text   # read-only use of P1's file
 
 _HERE = os.path.dirname(__file__)
