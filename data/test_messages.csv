@@ -1,31 +1,31 @@
 text,label,language,scam_type,source
-"Your HDFC account will be suspended today. Complete KYC now at http://hdfc-kycupdate.top to avoid closure",1,en,kyc,self-written
-"Final notice: Aadhaar not verified. Click bit.ly/aadhaar-fix and enter your details within 1 hour",1,en,kyc,self-written
-"Dear customer your Paytm wallet is limited. Update KYC at http://paytm-care.xyz now",1,en,kyc,self-written
-"Your SIM will be blocked in 24 hours due to incomplete KYC. Call 98XXXXXXXX to verify",1,en,kyc,self-written
-"Dear winner, you have been chosen for a Rs 25 lakh KBC lottery. Contact our manager on WhatsApp to claim",1,en,lottery,self-written
-"Flipkart anniversary: you won a Samsung TV. Pay Rs 999 shipping to receive it",1,en,lottery,self-written
-"Your mobile number won 10 lakh in the Jio lucky draw. Reply with your bank account number",1,en,lottery,self-written
-"Hiring online reviewers, earn Rs 3000 daily. Deposit Rs 1000 to activate your account",1,en,job,self-written
-"Amazon is hiring for work from home. Pay Rs 750 training fee to confirm your seat",1,en,job,self-written
-"Telegram task job: like videos and earn Rs 5000. Join now and pay Rs 200 to unlock tasks",1,en,job,self-written
-"Your power connection will be disconnected tonight at 9:30 pm as bill is unpaid. Call 90XXXXXXXX",1,en,electricity_bill,self-written
-"Electricity board notice: last bill not updated. Pay Rs 10 at http://power-bill-pay.top to avoid disconnection",1,en,electricity_bill,self-written
-"Your electricity service will stop today. Download this app to pay dues immediately",1,en,electricity_bill,self-written
-"You have received Rs 5000 on PhonePe. Scan this QR code and enter your PIN to accept",1,en,upi,self-written
-"Your courier is held at customs. Pay Rs 1850 at http://courier-clear.xyz to release the parcel",1,en,other,self-written
-"Your OTP for SBI is 483920. Do not share. -SBI",0,en,none,self-written
-"Your KYC verification is complete. Thank you for updating your details",0,en,none,self-written
-"Rs 1200 credited to your account from salary. Available balance Rs 18450",0,en,none,self-written
-"Your electricity bill for November is Rs 980. Last date 20 Dec. Pay on the official app",0,en,none,self-written
-"Interview scheduled with the HR team on Wednesday at 10:30 am. Please carry your ID card",0,en,none,self-written
-"Track your order at https://www.amazon.in/orders",0,en,none,self-written
-"Your refund of Rs 450 has been credited to your original payment method",0,en,none,self-written
-"Class test on Friday is postponed to Monday",0,en,none,self-written
-"Your flight 6E 214 departs at 7:45 am. Web check-in is open",0,en,none,self-written
-"Mom: reached home safely, will call you in the evening",0,en,none,self-written
-"Your credit card statement is generated. Minimum due Rs 500, due date 5 Jan",0,en,none,self-written
-"Your OTP for Aadhaar login is 215604. Valid for 10 minutes. Do not share with anyone",0,en,none,self-written
-"Your gas cylinder booking is confirmed. Delivery within 3 days",0,en,none,self-written
-"Lunch today at 1? I will wait near the canteen",0,en,none,self-written
-"Your library membership has been renewed until June",0,en,none,self-written
+"Alert: your bank account is frozen due to suspicious activity. Re-confirm identity at http://secure-bank-verify.top within 2 hours",1,en,kyc,self-written
+"Your pan card is not linked with Aadhaar. Pay Rs 120 at http://pan-link-portal.click to complete the process today",1,en,kyc,self-written
+"Important: your wallet KYC is pending. Submit documents at http://wallet-kyc-update.xyz or your balance will be blocked",1,en,kyc,self-written
+"Your debit card has been temporarily disabled. Re-enable it by entering card details at http://card-reactivate.top",1,en,kyc,self-written
+"You are the lucky winner of a Rs 15 lakh cash prize in our festival draw. Pay Rs 2200 processing charge to claim",1,en,lottery,self-written
+"Congratulations! Your mobile number was selected for a free iPhone. Send Rs 499 courier charge to receive it",1,en,lottery,self-written
+"Big news: you won Rs 50,000 in the shopping mall raffle. Share your bank details to get the amount",1,en,lottery,self-written
+"Work from home data entry: earn Rs 12000 monthly. Pay Rs 350 registration fee to start today",1,en,job,self-written
+"Online part-time job: earn Rs 1500 per day by completing simple tasks. Deposit Rs 500 to unlock your account",1,en,job,self-written
+"Urgent requirement for telecallers, salary Rs 20000. Pay Rs 800 for training kit and join immediately",1,en,job,self-written
+"Your electricity connection will be disconnected in 3 hours due to unpaid bill. Call 91XXXXXXXX to pay now",1,en,electricity_bill,self-written
+"Electricity bill overdue: pay Rs 15 at http://bill-pay-now.xyz to avoid power cut tonight",1,en,electricity_bill,self-written
+"Your gas connection will be cancelled today. Contact our officer on 88XXXXXXXX and pay pending dues",1,en,electricity_bill,self-written
+"Your UPI account is blocked. Verify your PIN at http://upi-verify-now.top to restore access",1,en,upi,self-written
+"Your courier is stuck at customs. Pay Rs 2100 at http://parcel-release.click to receive it",1,en,other,self-written
+"Your OTP for SBI login is 604821. Do not share with anyone. -SBI",0,en,none,self-written
+"Your electricity bill of Rs 1240 has been generated. Due date 22 Dec. Pay via the official app",0,en,none,self-written
+"Rs 2000 credited to your account from salary. Available balance Rs 21500",0,en,none,self-written
+"Your KYC verification is complete. Your account is now active",0,en,none,self-written
+"Interview scheduled with HR on Thursday at 11 am. Please carry your ID card",0,en,none,self-written
+"Your Amazon order has been shipped and will arrive on Saturday",0,en,none,self-written
+"Your refund of Rs 600 has been credited to your original payment method",0,en,none,self-written
+"The class test scheduled for Friday has been postponed to Monday",0,en,none,self-written
+"Your flight 6E 318 departs at 8:15 am. Web check-in is open",0,en,none,self-written
+"Mom: reached home safely. Will call you in the evening",0,en,none,self-written
+"Your credit card statement is ready. Minimum due Rs 600, due date 8 Jan",0,en,none,self-written
+"Your OTP for Aadhaar login is 317450. Valid for 10 minutes. Do not share",0,en,none,self-written
+"Your gas cylinder booking is confirmed. Delivery within 2 days",0,en,none,self-written
+"Lunch at 1? I will wait near the canteen",0,en,none,self-written
+"Your library membership has been renewed until July",0,en,none,self-written
